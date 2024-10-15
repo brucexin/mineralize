@@ -1,0 +1,6 @@
+130,132c130
+<         if current_theme && current_theme.javascripts.include?('theme_module')
+<           javascript_include_tag current_theme.javascript_path('theme_module'), type: "module"
+<         elsif current_theme && current_theme.javascripts.include?('theme')
+---
+>         if current_theme && current_theme.javascripts.include?('theme')
