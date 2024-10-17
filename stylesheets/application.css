@@ -1,5 +1,22 @@
 @import url(../../../stylesheets/application.css);
 
+/********************* wiki section *********************/
+div.wiki img {
+  vertical-align: middle;
+  max-width: 50%;
+  transition: max-width 0.5s ease-in-out; 
+}
+
+div.wiki img.full-width {
+  max-width: 100%;
+}
+
+/* or use !important to override max-width */
+/* .full-width {
+  max-width: 100% !important; 
+} */
+
+/********************* scroll-to-top section *********************/
 @font-face {
   font-family: 'fonticon';
   src:  url('../fonticon/fonts/fonticon.eot?l53jvf');
@@ -36,3 +53,4 @@
 .scroll-to-top:hover {
   border: 1px solid dimgray;
 }
+/********************* End scroll-to-top section *********************/
