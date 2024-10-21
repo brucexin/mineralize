@@ -16,6 +16,14 @@ div.wiki img.full-width {
   max-width: 100% !important; 
 } */
 
+/********************* iframe preview section *********************/
+.filecontent-container > .filecontent {
+  /* flex-grow: 1; */
+  width: 100%;
+  border: none;
+}
+
+
 /********************* scroll-to-top section *********************/
 @font-face {
   font-family: 'fonticon';

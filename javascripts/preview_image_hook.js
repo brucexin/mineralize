@@ -1,9 +1,9 @@
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('DOMContentLoaded ', window.location.pathname);
-    console.log('preview image zoom and clickable');
+    // console.log('DOMContentLoaded ', window.location.pathname);
+    // console.log('preview image zoom and clickable');
 
     let paths = window.location.pathname.split('/');
-    console.log('paths', paths);
+    // console.log('paths', paths);
 
     // wiki_show_pattern = /projects/\d+/\/wiki$/;
     // match /project/<project_id>/wiki
