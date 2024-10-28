@@ -23,6 +23,13 @@ div.wiki img.full-width {
   border: none;
 }
 
+/********************* draft section *********************/
+.draft-message {
+  color:chocolate;
+  font-size: .5rem;
+  font-style: italic;
+}
+
 
 /********************* scroll-to-top section *********************/
 @font-face {
